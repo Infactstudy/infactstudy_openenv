@@ -1,0 +1,14 @@
+name: InfactStudy AI Tutor
+version: 1.0.0
+description: Student asks doubt, AI agent answers. Real-world study app task.
+entrypoint: main:app
+tags:
+  - education
+  - openenv
+tasks:
+  - id: easy
+    description: Concept recall - Newton's first law
+  - id: medium
+    description: Numerical - Force to acceleration
+  - id: hard
+    description: Derivation - Lens formula
